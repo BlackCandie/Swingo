@@ -4,6 +4,10 @@ Pick a sound, swing your phone, and the sound plays. Whips, sword swooshes, lase
 
 **Version 1.6** · Android 6.0 or newer · about 50 KB · works fully offline
 
+## Download
+
+Get the latest version from the [Releases page](https://github.com/BlackCandie/Swingo/releases/latest). Pick `Swingo-vX.X.apk`, or `Swingo-vX.X.zip` if your browser refuses the APK. Install steps are below.
+
 ## Features
 
 - Plays a sound when you swing or shake your phone (accelerometer and gyro)
@@ -15,10 +19,10 @@ Pick a sound, swing your phone, and the sound plays. Whips, sword swooshes, lase
 
 ## How to install
 
-1. Download `Swingo-v1.6.zip` and extract it. The zip is only there because browsers often refuse to download raw `.apk` files.
-2. Open `Swingo-v1.6.apk` from your Files or Downloads app.
+1. Download `Swingo-vX.X.apk` from the release page. If your browser refuses to download it or shows a scary file-type warning, download `Swingo-vX.X.zip` instead and extract it. It contains the same APK.
+2. Open `Swingo-vX.X.apk` from your Files or Downloads app.
 3. If Android says it can't install apps from this source, tap **Settings** and switch on **Allow from this source** (for the app you downloaded with, such as Chrome or Files). Then go back and press Install.
-4. If **Play Protect** shows "This app is unsafe" or "Blocked", tap **More detail** (it's a small link, and that's where the install button hides), then **Install anyway**.
+4. If **Play Protect** shows "This app is unsafe" or "Blocked", tap **More details** (it's a small link, and that's where the install button hides), then **Install anyway**.
 5. Open Swingo, choose a sound, press **Start motion**, and swing.
 
 Updating: install the newer APK over the old one. Your sounds and presets are kept.
@@ -47,10 +51,4 @@ Google has announced "developer verification", which asks developers to register
 
 ## Check your download
 
-SHA-256 of `Swingo-v1.6.apk`:
-
-```
-abab880349d60fa80569a3deff60f5d3e06bfc8246c16f3df9aee3bd9cec7a19
-```
-
-Compare it with the output of `sha256sum Swingo-v1.6.apk` (or any hash tool) to confirm the file wasn't changed.
+Each release page lists the SHA-256 checksum of its APK. Compare it with the output of `sha256sum Swingo-vX.X.apk` (or any hash tool) to confirm the file wasn't changed.
